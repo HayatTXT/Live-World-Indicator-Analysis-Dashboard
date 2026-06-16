@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌍 World Indicator Analysis Dashboard
 
 An interactive Power BI dashboard that fetches live data from the **World Bank API** to analyze global indicators across economics, health, environment, technology, trade, labour markets, and poverty — covering **2016 to present** across all countries.
@@ -136,3 +137,7 @@ pip install requests pandas numpy
 - Country metadata (region, income level, lending type) merged from World Bank countries endpoint
 - Aggregated country groups (e.g. "World", "Sub-Saharan Africa") excluded from analysis
 - `country_id` = ISO 2-letter country code used as key across all tables
+=======
+# Live-World-Indicator-Analysis-Dashboard
+An interactive Power BI dashboard that fetches live data from the World Bank API to analyze global indicators across economics, health, environment, technology, trade, labour markets, and poverty — covering 2016 to present across all countries.
+>>>>>>> 94dbdc3369356d950ba447474d196de9bbc4533b
