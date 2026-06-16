@@ -114,8 +114,8 @@ pip install requests pandas numpy
 
 1. Clone the repo
 ```bash
-git clone https://github.com/yourusername/world-indicator-analysis.git
-cd world-indicator-analysis
+git clone https://github.com/HayatTXT/Live-World-Indicator-Analysis-Dashboard
+cd Live-World-Indicator-Analysis-Dashboard
 ```
 
 2. Install dependencies
